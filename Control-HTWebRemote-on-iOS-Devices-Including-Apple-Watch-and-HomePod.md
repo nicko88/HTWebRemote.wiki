@@ -71,6 +71,8 @@ To do this we can use a Shortcut like this:
 
 Here you can see 2 buttons labeled "ON" and "OFF".  You can see where it says **sendbtn('1', '1', 'True')**, and then there are 2 numbers.  The first number is the **remoteID** and the second number is the **btnIndex**
 
+Keep in mind that the btnIndex will change if you modify the remote in HTWebRemote (particularly if you edit any items on the remote that come before your button). So you will need to check for the new btnIndex and update your Shortcut.
+
 You can download a copy of this Shortcut Template from here: [HTWR - Remote Button Trigger](https://www.icloud.com/shortcuts/6f24cfc44af04538ab3245bf664d9a35)
 
 ## Send a Command With Siri
