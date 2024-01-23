@@ -11,7 +11,7 @@ Here is a list of other confirmed working devices and how to control them.
 
 ## AppleTV
 
-### Pyatv Method (python atvremote)
+### Pyatv Method ([python atvremote](https://pyatv.dev/documentation/atvremote/))
 todo
 
 ### Home Assistant Method
