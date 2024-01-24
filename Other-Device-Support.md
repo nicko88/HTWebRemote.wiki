@@ -11,6 +11,7 @@ Here is a list of other confirmed working devices and how to control them.
 * [Global Caché IP2IR iTach TCP/IP to IR Converter](#global-caché-ip2ir-itach-tcpip-to-ir-converter)
 * [Amazon Alexa Routines + Voice Monkey](#amazon-alexa-routines--voice-monkey)
 * [Insteon](#insteon)
+* [Lutron](#lutron)
 
 ## AppleTV
 
@@ -117,9 +118,15 @@ See Above
 ### Home Assistant Method 
 Triggering an INSTEON scene on or off is done via automations. Two services are provided to support this feature:
 
-insteon.scene_on
-group: (required) The INSTEON scene number to trigger.
-insteon.scene_off
+insteon.scene_on<br>
+group: (required) The INSTEON scene number to trigger.<br>
+insteon.scene_off<br>
 group: (required) The INSTEON scene to turn off
 
 https://www.home-assistant.io/integrations/insteon#insteon-scenes
+
+## Lutron
+
+To control a Lutron system, you need to have a [Lutron Smart Bridge PRO](https://www.amazon.com/dp/B00Z8AXQCQ).
+
+todo
