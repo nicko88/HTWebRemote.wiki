@@ -1,5 +1,3 @@
-# Topics
-
 ## Other Device Support
 [Click here](https://github.com/nicko88/HTWebRemote/wiki/Other-Device-Support) to see other devices that people have successfully controlled with HTWebRemote.
 
