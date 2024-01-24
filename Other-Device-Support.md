@@ -26,20 +26,13 @@ NOTE: All AppleTVs are called by the same HTWebRemote device, the command has th
 <br>
 
 **Example HTWebRemote Device Setup:**
-
-DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
-
-URL=`http://HA-IP-ADDRESS:8123`
-
-AUTH=`bearer:USER_KEY`
-
-<br>
+* DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
+* URL=`http://HA-IP-ADDRESS:8123`
+* AUTH=`bearer:USER_KEY`
 
 **Example HTWebRemote Command:**
-
-CMD=`/api/services/remote/send_command`
-
-PARAM=`{"entity_id":"remote.master_bedroom_atv","command":"menu"}`
+* CMD=`/api/services/remote/send_command`
+* PARAM=`{"entity_id":"remote.master_bedroom_atv","command":"menu"}`
 
 
 Where `master_bedroom_atv` is the name set up in Home Assistant for the particular AppleTV Remote
@@ -82,16 +75,11 @@ To set up the iTach in HTWebRemote:
 Here is an example using the port 3 blaster to command a Samsung TV Power On/Off:
 
 **Example HTWebRemote Device Setup:**
-
-DEVICE=[tcp](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#tcp)
-
-IP:PORT=`IP_ADDRESS:4998`
-
-<br>
+* DEVICE=[tcp](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#tcp)
+* IP:PORT=`IP_ADDRESS:4998`
 
 **Example HTWebRemote Commands:**
-
-CMD=`sendir,1:3,1,38000,1,69,169,168,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,63,21,63,21,63,21,63,21,63,21,63,21,1794,169,168,21,21,21,3694,<CR>`
+* CMD=`sendir,1:3,1,38000,1,69,169,168,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,63,21,63,21,63,21,63,21,63,21,63,21,1794,169,168,21,21,21,3694,<CR>`
 
 
 ## Amazon Alexa Routines + Voice Monkey
@@ -109,24 +97,16 @@ An Example for controlling an Insteon Scene to dim lights.
 <br>
 
 **Example HTWebRemote Device Setup:**
-
-DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
-
-URL=`https://api.voicemonkey.io/trigger?access_token=your_api_token_here`
-
-<br>
+* DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
+* URL=`https://api.voicemonkey.io/trigger?access_token=your_api_token_here`
 
 **Example HTWebRemote Commands:**
 
 Call a scene:
-
-CMD=`&monkey=theater-lights-full`
-
-<br>
+* CMD=`&monkey=theater-lights-full`
 
 Set Honeywell thermostat to 68 degrees:
-
-CMD=`&monkey=thermostat-68`
+* CMD=`&monkey=thermostat-68`
 
 ## Insteon
 
