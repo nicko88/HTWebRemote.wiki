@@ -23,14 +23,24 @@ AppleTV needs to be discovered by Home Assistant as a Remote. There is also a on
 
 NOTE: All AppleTVs are called by the same HTWebRemote device, the command has the actual entity id to differentiate which AppleTV is being controlled.
 
+<br>
+
 **Example HTWebRemote Device Setup:**
-DEVICE=`httppost`
+
+DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
+
 URL=`http://HA-IP-ADDRESS:8123`
+
 AUTH=`bearer:USER_KEY`
 
+<br>
+
 **Example HTWebRemote Command:**
+
 CMD=`/api/services/remote/send_command`
+
 PARAM=`{"entity_id":"remote.master_bedroom_atv","command":"menu"}`
+
 
 Where `master_bedroom_atv` is the name set up in Home Assistant for the particular AppleTV Remote
 
@@ -65,15 +75,22 @@ To set up the iTach in HTWebRemote:
 5.  Click Convert.
 6.  Copy the Global Cache code generated to CMD= on a button in HTWebRemote.
 7.  Change the number after the colon depending on the port, for instance port 3 is the blaster.  You can verify this by connecting to the IP address of the iTach in a browser, you may need to configure port 3 as a blaster if needed.
-8.  Add a ,\<CR> to the end of the CMD after the last number.
+8.  Add a `,<CR>` to the end of the CMD after the last number.
+
+<br>
 
 Here is an example using the port 3 blaster to command a Samsung TV Power On/Off:
 
 **Example HTWebRemote Device Setup:**
-DEVICE=`tcp`
+
+DEVICE=[tcp](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#tcp)
+
 IP:PORT=`IP_ADDRESS:4998`
 
+<br>
+
 **Example HTWebRemote Commands:**
+
 CMD=`sendir,1:3,1,38000,1,69,169,168,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,63,21,63,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,63,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,63,21,63,21,63,21,63,21,63,21,63,21,1794,169,168,21,21,21,3694,<CR>`
 
 
@@ -89,16 +106,27 @@ An Example for controlling an Insteon Scene to dim lights.
 5. Enable the Voice Monkey Skill on your Alexa App.
 6. In Alexa App - you should now see both the Insteon Scene and the Voice Monkey Device with similar name (Full Lights On), create a Routine when Voice Monkey Full Lights On is 'pressed' then execute the Full Lights on Scene.  The Voice Monkey Devices show up as doorbells in Alexa.
 
+<br>
+
 **Example HTWebRemote Device Setup:**
-DEVICE=`httppost`
+
+DEVICE=[httppost](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
+
 URL=`https://api.voicemonkey.io/trigger?access_token=your_api_token_here`
 
+<br>
+
 **Example HTWebRemote Commands:**
+
 Call a scene:
+
 CMD=`&monkey=theater-lights-full`
 
+<br>
+
 Set Honeywell thermostat to 68 degrees:
-CMD=&monkey=thermostat-68
+
+CMD=`&monkey=thermostat-68`
 
 ## Insteon
 
