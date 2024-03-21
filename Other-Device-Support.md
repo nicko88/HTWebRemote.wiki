@@ -51,7 +51,30 @@ https://www.amazon.com/dp/B0759HSLP1
 todo
 
 ## Zidoo Media Player Box
-todo
+Zidoo can be controlled through a standard HTTP REST API.
+
+Documentation for the Zidoo API and all its commands can be found here:
+
+https://www.zidoo.tv/Support/developer/flag/control.html
+
+<br>
+
+**Example HTWebRemote Device Setup:**
+
+* DEVICE=[httpget](https://htmlpreview.github.io/?https://github.com/nicko88/HTWebRemote/blob/master/HTWebRemote/Util/html/doc.html#httppost)
+* URL=`http://ZIDOO.IP.ADDR:9529`
+
+**Example HTWebRemote Commands:**
+
+Press the Menu button:
+* CMD=`/ZidooControlCenter/RemoteControl/sendkey?key=Key.Menu`
+
+Open an app:
+* CMD=`/ZidooControlCenter/Apps/openApp?packageName=com.zidoo.audioplayer`
+
+You should be able to get a list of app package names by going to:
+
+http://ZIDOO.IP.ADDR:9529/ZidooControlCenter/Apps/getApps
 
 ## Global Caché IP2IR iTach TCP/IP to IR Converter
 This is a good device if you want to control some IR device that doesn't have IP or rs232 control.
