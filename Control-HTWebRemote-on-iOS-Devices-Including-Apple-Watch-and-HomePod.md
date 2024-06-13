@@ -51,7 +51,7 @@ You can get super creative with these menus, even building cascading menus multi
 
 ## Trigger an Existing HTWebRemote Button
 
-This one's a little more tricky, but can be worth it to save time if you already have a nice macro button created in HTWebRemote and you want the Shortcut to automatically be updated if you change the button commands in HTWebRemote.
+This can be useful if you already have a nice macro button created in HTWebRemote and you want the Shortcut to automatically be updated if you change the button commands in HTWebRemote for that button.
 
 To do this we can use a Shortcut like this:
 
@@ -59,19 +59,13 @@ To do this we can use a Shortcut like this:
 
 **remoteID** should be self-explanatory, it is the Remote ID where the button is located in HTWebRemote.
 
-**btnIndex** can be found like this.  First open the remote page in your web browser.  Next right-click on the web page and choose "view page source".  Scroll down until you find the button code which looks like this:
+**btnIndex** can be found here:
 
-    <div class="container body-content">
-	<h4 style="color: #FFFFFF;">Power</h4>
-	<div class="form-group ngroup">
-	<div class="nrow">
-	<div class="nitem" style="flex-grow: 1;"><button onclick="sendbtn('1', '1', 'True')" class="btn" style="background-color: #28A745; color: #FFFFFF;">ON</button></div>
-	<div class="nitem" style="flex-grow: 1;"><button onclick="sendbtn('1', '2', 'True')" class="btn" style="background-color: #DC3545; color: #FFFFFF;">OFF</button></div>
-	</div>
+<img src="https://github.com/nicko88/HTWebRemote/assets/1866075/74ec01ea-a7de-4623-8d5d-cb989387a01e" width="777px" />
 
-Here you can see 2 buttons labeled "ON" and "OFF".  You can see where it says **sendbtn('1', '1', 'True')**, and then there are 2 numbers.  The first number is the **remoteID** and the second number is the **btnIndex**
+Simply click the Url-cmd link, and you will get a popup window that contains the remoteID and btnIndex for that button which you can put into the Shortcut.
 
-Keep in mind that the btnIndex will change if you modify the remote in HTWebRemote (particularly if you edit any items on the remote that come before your button). So you will need to check for the new btnIndex and update your Shortcut.
+Keep in mind that the btnIndex will change if you modify the remote in HTWebRemote (particularly if you add/remove any items on the remote that come before your button). So you will need to check for the new btnIndex and update your Shortcut.
 
 You can download a copy of this Shortcut Template from here: [HTWR - Remote Button Trigger](https://www.icloud.com/shortcuts/6f24cfc44af04538ab3245bf664d9a35)
 
